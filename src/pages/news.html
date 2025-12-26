@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+@@include('../components/_header.html')
+
+<section class="news-page">
+
+  <article class="news-content">
+    <h1 id="news-title" class="news-title"></h1>
+    <div id="news-date" class="news-date"></div>
+    <img id="news-img" class="news-image" alt="">
+    <span id="news-desc" class="news-desc"></span>
+    <div id="news-text" class="news-text"></div>
+  </article>
+  
+</section>
+
+<script src="assets/js/news-data.js"></script>
+<script src="assets/js/news.js"></script>
+@@include('../components/_footer.html')
+
+</body>
+</html>

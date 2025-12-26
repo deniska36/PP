@@ -1,0 +1,94 @@
+.block-contacts{
+    padding-top: 150px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    gap: 100px;
+    .block-contacts-left{
+        width: 292px;
+        height: 300px;
+        background-color: var(--block-color);
+        border-radius: 25px;
+        box-sizing: border-box;
+        align-items: flex-end;
+        padding: 45px 40px;
+        padding-top: 220px;
+        font-size: 40px;
+        font-weight: 500;
+    }
+    .block-contacts-right{
+        background-color: var(--block-color);
+        border-radius: 25px;
+        width: 1005px;
+        height: 544px;
+        display: flex;
+        gap: 60px;
+        align-items: center;
+        padding-left: 50px;
+        box-sizing: border-box;
+        .block-contacts-text{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: 16px;
+            .block-contacts-text-h{
+                font-size: 24px;
+                font-weight: 500;
+            }
+        }
+        .block-contacts-text-h{
+                font-size: 24px;
+                font-weight: 500;
+                width: 360px;
+        }
+        .block-contacts-btn{
+            width: 300px;
+            height: 47px;
+            border-radius: 5px;
+            color: var(--background-color);
+            background-color: var(--main-text-color);
+            border: none;
+            font-size: 18px;
+            margin-top: 25px;
+        }
+    }
+}
+.map{
+    width:500px;
+    border-radius: 25px;
+    height: 500px;
+}
+@media (max-width: 768px) {
+
+  .block-contacts {
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 60px;
+    margin-bottom: 60px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+
+
+  .block-contacts-right {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px;
+    align-items: flex-start;
+  }
+  .block-contacts-btn{
+    margin-left: 27px;
+  }
+  .map {
+    width: 100%;
+    height: 300px;
+  }
+
+  .map iframe {
+    height: 100%;
+  }
+}

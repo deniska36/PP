@@ -1,0 +1,126 @@
+.card {
+    width: 435px;
+    height: 608px;
+    border-radius: 25px;
+    padding: 20px;
+    background: var(--background-color);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 70px;
+    margin-bottom: 100px;
+    
+    .block-card-top {
+        width: 100%;
+        height: 288px;
+        position: relative;
+        overflow: hidden;
+        border-radius: 10px;
+        
+        .slider {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            
+            .slide {
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                opacity: 0;
+                transition: opacity 0.4s ease;
+            }
+            
+            .slide.active {
+                opacity: 1;
+            }
+        }
+        
+        .dots {
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+            
+            .dot {
+                width: 14px;
+                height: 14px;
+                border-radius: 50%;
+                border: 2px solid var(--light-blue-color);
+                cursor: pointer;
+                transition: 0.3s;
+            }
+
+            .dot.active {
+                background: var(--light-blue-color);
+            }
+        }
+        
+        .like{
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 8px;
+            z-index: 2;
+        }
+        
+        button{
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            cursor: default;
+            font-size: 14px;
+            width: 154px;
+            height: 28px;
+            border-radius: 35px;
+            background-color: rgba(16, 34, 62, 0.75);
+            border: none;
+            padding-inline: 0px;
+            padding-block: 0px;
+            color: white;
+            z-index: 2;
+        }
+    }
+    
+    .block-card-body{
+        font-size: 17px;
+        line-height: 21px;
+        text-transform: uppercase;
+        font-weight: 500;
+        flex-grow: 1;
+    }
+    
+    .block-card-bottom{
+        font-size: 18px;
+        line-height: 21px;
+        font-weight: 300;
+        
+        .block-card-btn{
+            display: flex;
+            gap: 110px;
+            margin-top: 30px;
+            justify-content: space-between;
+        }
+    }
+}
+
+.like-btn {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
+.bg-circle {
+    fill: transparent;
+    stroke-width: 1.5;
+    transition: fill 0.25s ease;
+}
+
+.like-btn.active .bg-circle {
+    fill: var(--background-color);
+}

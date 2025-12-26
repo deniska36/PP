@@ -1,0 +1,85 @@
+.header {
+  background-color: var(--header-color);
+}
+
+.header-inner {
+  height: 137px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 100px;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  gap: 50px;
+}
+
+#burger-toggle {
+  display: none;
+}
+
+.burger {
+  display: none;
+  width: 34px;
+  height: 24px;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.burger span {
+  height: 3px;
+  background: var(--main-text-color);
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+@media (max-width: 767px) {
+
+  .burger {
+    display: flex;
+    z-index: 30;
+  }
+
+  .logo {
+    z-index: 30;
+  }
+
+  .nav {
+    position: fixed;
+    inset: 0;
+    background: var(--background-color);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+
+    z-index: 20;
+  }
+
+  #burger-toggle:checked ~ .nav {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  #burger-toggle:checked + .burger span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  #burger-toggle:checked + .burger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  #burger-toggle:checked + .burger span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+}

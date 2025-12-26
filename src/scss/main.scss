@@ -1,0 +1,53 @@
+// ==== 1. Utils ====
+@use 'utils/variables';
+
+// ==== 2. Base styles ====
+@use 'base/reset';
+@use 'base/typography';
+@use 'base/layout';
+@use 'base/fonts';
+// ==== 3. Layout ====
+@use 'layout/container';
+// ==== 4. Components ====
+
+@use 'components/index';
+@use 'components/header';
+@use 'components/hero-banner';
+@use 'components/advantages';
+@use 'components/catalog';
+@use 'components/card';
+@use 'components/history';
+@use 'components/news';
+@use 'components/contacts';
+@use 'components/footer';
+@use 'components/form';
+@use 'components/banner';
+
+body{
+    margin: 0;
+    background-color: var(--background-color);
+    font-family: "Inter", sans-serif;
+    color: var(--main-text-color);
+    overflow-x: hidden;
+    font-size: 18px;
+}
+a{
+    text-decoration: none;
+    color: var(--main-text-color);
+}
+button{
+    color: var(--main-text-color);
+    font-size: 24px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+    
+}
+p:hover { color: var(--light-blue-color); }
+p{
+    margin: 0;
+}
+
